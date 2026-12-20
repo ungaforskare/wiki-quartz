@@ -1,4 +1,12 @@
-# Quartz v5
+# Wiki Quartz
+
+## Problem
+Kan vara svårt att köra lokalt, använd paketet serve istället.
+```bash
+npx quartz build --config quartz.config.local.yaml
+npx serve public
+```
+## Quartz v5
 
 > “[One] who works with the door open gets all kinds of interruptions, but [they] also occasionally gets clues as to what the world is and what might be important.” — Richard Hamming
 

@@ -1,0 +1,3 @@
+extends: ./quartz.config.yaml
+configuration:
+  baseUrl: localhost:3000
